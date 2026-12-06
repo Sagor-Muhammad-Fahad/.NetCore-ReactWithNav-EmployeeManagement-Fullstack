@@ -21,7 +21,7 @@ A full-stack web application to manage employees and their work experiences. Bui
 ### Backend
 | Technology | Purpose |
 |---|---|
-| ASP.NET Core 8 Web API | REST API |
+| ASP.NET Core 9 Web API | REST API |
 | Entity Framework Core | ORM |
 | SQL Server | Database |
 | Newtonsoft.Json | JSON serialization (reference loop handling) |
